@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Гурт Грим та Грім</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/media.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-container">
+        <nav class="header-nav">
+          <a href="./index.html" class="logo link">G&G</a>
+
+          <ul class="list nav-list">
+            <li><a href="#about" class="link header-text">Про гурт</a></li>
+            <li><a href="#concerts" class="link header-text">Концерти</a></li>
+            <li><a href="#gallery" class="link header-text">Галерея</a></li>
+            <li><a href="#contacts" class="link header-text">Контакти</a></li>
+          </ul>
+        </nav>
+        <button type="button" class="btn menu-open-btn" data-menu-open>
+          =
+        </button>
+      </div>
+      <div class="mob-menu is-hidden" data-menu>
+        <div>
+          <button type="button" class="btn menu-close-btn" data-menu-close>
+            X
+          </button>
+      <ul class="list mob-menu-list">
+            <li><a href="#about" class="mob-menu-text link current">Про гурт</a></li>
+            <li><a href="#concerts"  class="mob-menu-text link">Концерти</a></li>
+            <li><a href="#gallery"  class="mob-menu-text link">Галерея</a></li>
+            <li><a href="#contacts"  class="mob-menu-text link">Контакти</a></li>
+          </ul>
+      
+      </div>
+    </header>
+    <main>
+      <section class="hero" id="about">
+        <div class="container hero-container">
+          <h1 class="hero-title">Гурт «Грим та Грім»</h1>
+          <p class="hero-text">
+            Справжній український рок, який гуркоче в серці.
+          </p>
+          <p class="hero-text space">
+            «Грим та Грим» — це поєднання
+            <span class="hero-span">потужних</span> гітарних рифів, чесних
+            текстів і вибухової енергії сцени. Ми граємо для тих, хто цінує
+            живий звук, свободу та силу музики.
+          </p>
+          <p class="hero-text">
+            <span class="hero-span">Наші концерти</span> — це завжди контакт із
+            залом, драйв і емоції. Приєднуйся до нас на найближчих виступах і
+            відчуй цей саунд наживо!
+          </p>
+          <button class="btn hero-btn" data-modal-open>Замовити квиток</button>
+        </div>
+      </section>
+
+      <section class="concerts" id="concerts">
+        <div class="container">
+          <div class="concerts-wrapper">
+             <h2 class="concerts-title">Найближчі концерти</h2>
+            <table class="concerts-table">
+              <thead>
+                <tr>
+                  <th class="concerts-location">Місто / Заклад</th>
+                  <th class="concerts-location">К-сть місць</th>
+                  <th class="concerts-location">Дата і час</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Місто / Заклад">Київ — Docker-G Pub</td>
+                  <td data-label="К-сть місць">250</td>
+                  <td data-label="Дата і час">25.10.2025, 19:00</td>
+                  <td>
+                         <a href="#contacts" class="link concerts-btn">Замовити квиток</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Місто / Заклад">Львів — FESTrepublic</td>
+                  <td data-label="К-сть місць">400</td>
+                  <td data-label="Дата і час">01.11.2025, 20:00</td>
+                  <td>
+                      <a href="#contacts" class="link concerts-btn">Замовити квиток</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Місто / Заклад">Одеса — Зелений театр</td>
+                  <td data-label="К-сть місць">700</td>
+                  <td data-label="Дата і час">09.11.2025, 19:30</td>
+                  <td>
+                        <a href="#contacts" class="link concerts-btn">Замовити квиток</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Місто / Заклад">Львів — FESTrepublic</td>
+                  <td data-label="К-сть місць">500</td>
+                  <td data-label="Дата і час">16.11.2025, 19:00</td>
+                  <td>
+                 <a href="#contacts" class="link concerts-btn">Замовити квиток</a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="members" id="gallery">
+        <div class="container">
+          <h2 class="members-title">Учасники гурту</h2>
+          <ul class="members-list  list" dir="ltr">
+            <li class="member ">
+              <img src="./images/maksim.png" alt="Максим" />
+              <p class="members-name">Максим — гітара</p>
+            </li>
+            <li class="member ">
+              <img src="./images/olena.png" alt="Олена" />
+              <p class="members-name">Олена — вокал</p>
+            </li>
+            <li class="member ">
+              <img src="./images/taras.png" alt="Тарас" />
+              <p class="members-name">Тарас — барабани</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="about">
+        <div class="container">
+          <div>
+            <h2 class="about-title">Наша історія</h2>
+            <div class="about-start">
+              <div>
+                <p class="about-text">
+                  «Грим та Грим» народився з бажання створювати музику, яка
+                  відгукується серцем. Ми почали свій шлях у маленькій студії в
+                  центрі Києва, де кожен акорд, кожне слово було наповнене
+                  емоціями та переживаннями. Це було місце, де народжувались
+                  наші перші пісні, де ми вчилися грати разом як єдиний
+                  організм.
+                </p>
+                <p class="about-text">
+                  За роки нашої діяльності ми виступили на десятках сцен, від
+                  невеликих клубів до великих фестивалів. Наша музика — це
+                  поєднання традиційного року з сучасними елементами, що робить
+                  її унікальною та впізнаваною. Ми не боїмося експериментувати
+                  зі звуком, додаючи електронні елементи або народні
+                  інструменти.
+                </p>
+              </div>
+              <!-- <img src="./images/about.jpg" class="about-img" alt="Концерт" /> -->
+              <img srcset="./images/about.jpg 1x, ./images/about-2x.jpg 2x" src="./images/about.jpg" class="about-img" alt="Концерт"  />
+            </div>
+            <p class="about-text">
+              Кожен наш виступ — це не просто концерт, а справжня подія, де ми
+              ділимося своєю енергією з глядачами та створюємо неповторну
+              атмосферу. Ми віримо, що музика має силу об'єднувати людей,
+              створювати спільноти та надихати на зміни.
+            </p>
+            <p class="about-text about-text-last">
+              Наш колектив складається з досвідчених музикантів, кожен з яких
+              привносить свій унікальний стиль та бачення. Максим створює
+              неймовірні гітарні рифи, Олена зачаровує своїм вокалом, а Тарас
+              тримає ритм, який змушує серця битися в унісон з музикою.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contacts" id="contacts">
+        <div class="container contacts-container">
+          <h2 class="contacts-title">Зв'яжись з нами</h2>
+          <p class="contacts-text">
+            Хочеш замовити виступ або маєш питання? Пиши!
+          </p>
+          <div class="contacts-order">
+            <div>
+              <form class="contacts-form" id="contact-form">
+                <label class="contacts-reg-title"
+                  >Ім’я
+                  <input
+                    type="text"
+                    name="name"
+                    class="contacts-reg-input"
+                    required
+                /></label>
+                <label class="contacts-reg-title"
+                  >Email
+                  <input
+                    type="email"
+                    class="contacts-reg-input"
+                    name="email"
+                    required
+                /></label>
+                <label class="contacts-reg-title reg-textarea"
+                  >Повідомлення
+                  <textarea
+                    name="message"
+                    class="contacts-reg-input"
+                    placeholder="Розкажи про свої ідеї..."
+                  ></textarea>
+                </label>
+                <button type="submit" class="btn contacts-reg-btn">
+                  Відправити
+                </button>
+              </form>
+            </div>
+            <div class="contacts-map">
+              <p class="contacts-map-title">Наше місцезнаходження</p>
+              <iframe
+                class="contacts-map-card"
+                src="https://maps.google.com/maps?q=kyiv&output=embed"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-desc">
+          <p class="footer-text">© 2025 «Грим та Грім». Всі права захищені.</p>
+          <address>
+            <ul class="list footer-address">
+              <li class="footer-item">
+                <a href="mailto:booking@grymandgrim" class="link footer-contacts">
+                  booking@grymandgrim</a
+                >
+              </li>
+              <li class="footer-item">
+                <a href="tel:+380991234567" class="link footer-contacts"
+                  >+38 (099) 123-45-67</a
+                >
+              </li>
+            </ul>
+          </address>
+        </div>
+        <p class="footer-text ">Instagram - YouTube - Facebook</p>
+      </div>
+    </footer>
+
+  <div class="backdrop is-hidden" data-modal>
+      <div class="modal">
+        <button type="button" class="btn modal-close-btn" data-modal-close> X
+           </button>
+        <h2 class="modal-title">Замовити квиток</h2>
+        <form class="modal-form">
+          <div class="modal-field">
+            <label for="user-name" class="modal-form-title">Name</label>
+              <input type="text" class="modal-form-input" name="user-name" id="user-name" required />
+          </div>
+          <div class="modal-field">
+            <label for="modal-email" class="modal-form-title">Email</label>
+              <input type="email" class="modal-form-input" name="user-email" id="modal-email" required />
+          </div>
+          <button type="submit" class="modal-btn">Send</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="./js/modal.js"></script>
+    <script src="./js/mobile-menu.js"></script>
+  </body>
+</html>
